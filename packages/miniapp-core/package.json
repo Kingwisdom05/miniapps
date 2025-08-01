@@ -12,9 +12,9 @@
   "scripts": {
     "clean": "rm -rf dist esm",
     "prebuild": "npm run clean",
-    "build": "pnpm build:cjs & pnpm build:esm",
-    "build:cjs": "tsc -p tsconfig.node.json",
-    "build:esm": "tsc -p tsconfig.json",
+    "build": "node init && pnpm build:cjs & pnpm build:esm",
+    "build:cjs": "node init && tsc -p tsconfig.node.json",
+    "build:esm": "node init && tsc -p tsconfig.json",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
