@@ -2,7 +2,7 @@
   "private": true,
   "name": "miniapps",
   "scripts": {
-    "build": "turbo build",
+    "build": "node init && turbo build",
     "clean": "pnpm run --r --parallel clean && rm -rf packages/**/*.json.tmp",
     "changeset:prepublish": "pnpm --filter './packages/*' build",
     "changeset:publish": "pnpm changeset:prepublish && changeset publish",
@@ -12,7 +12,7 @@
     "check:types": "turbo typecheck",
     "check:write": "biome check --write --unsafe .",
     "deps": "pnpx taze -r",
-    "dev": "turbo dev",
+    "dev": "node init && turbo dev",
     "docs:dev": "pnpm --filter site dev",
     "format": "biome format --write",
     "knip": "knip",

@@ -16,10 +16,10 @@
   ],
   "license": "MIT",
   "scripts": {
-    "build": "pnpm run clean && tsc --project tsconfig.build.json",
+    "build": "node init && pnpm run clean && tsc --project tsconfig.build.json",
     "check:types": "tsc --noEmit",
     "clean": "rm -rf dist tsconfig.tsbuildinfo",
-    "dev": "pnpm run src/cli.ts"
+    "dev": "node init && pnpm run src/cli.ts"
   },
   "devDependencies": {
     "@farcaster/tsconfig": "workspace:*",

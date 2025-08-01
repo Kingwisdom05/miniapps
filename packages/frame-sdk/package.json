@@ -11,9 +11,9 @@
   "scripts": {
     "clean": "rm -rf dist",
     "prebuild": "npm run clean",
-    "build": "pnpm build:cjs && pnpm build:umd",
-    "build:cjs": "tsc",
-    "build:umd": "node scripts/build.js",
+    "build": "node init && pnpm build:cjs && pnpm build:umd",
+    "build:cjs": "node init && tsc",
+    "build:umd": "node init && node scripts/build.js",
     "typecheck": "tsc --noEmit"
   },
   "files": [
